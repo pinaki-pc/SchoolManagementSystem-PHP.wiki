@@ -1,0 +1,1 @@
+``Welcome to the SchoolMan![main image hero](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.codester.com%2Fitems%2F3392%2Fschool-app-school-management-system&psig=AOvVaw23MwuWJdL7f0cKAghBVH8J&ust=1606907202956000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjWqffRrO0CFQAAAAAdAAAAABAJ)agementSystem-PHP wiki!
